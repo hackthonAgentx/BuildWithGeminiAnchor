@@ -1,0 +1,66 @@
+# Local configuration, credentials, and runtime data
+.env*
+!.env.example
+*.pem
+*-key.json
+credentials*.json
+application_default_credentials.json
+config/workspaces.local.yaml
+/workspaces/
+/artifacts/
+.threads/
+.adk/
+.google-agents-cli/
+.agents-cli-scripts/
+.persist_vector_store
+.saved_chats
+*.db
+*.db-journal
+*.sqlite*
+*.log
+
+# Python dependencies, builds, and caches
+.venv*
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.cache/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ty/
+.coverage*
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+
+# Frontend dependencies, build output, and browser test reports
+**/node_modules/
+**/dist/
+*.tsbuildinfo
+npm-debug.log
+yarn-error.log
+web/test-results/
+web/playwright-report/
+
+# Terraform local configuration and state
+.terraform/
+.terraform.lock.hcl
+*.tfstate*
+terraform/terraform.tfvars
+terraform/*.auto.tfvars
+my_env.tfvars
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.history/
+.DS_Store
+Thumbs.db
+tmp*
